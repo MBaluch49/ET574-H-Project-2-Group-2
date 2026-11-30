@@ -14,4 +14,4 @@ class TestNumberPowerN(unittest.TestCase):
         self.assertEqual(number_power_n(5, 0), 1)
         self.assertEqual(number_power_n(-3, 0), 1)
 
-#  python3 -m unittest test_math.py <- I used this command to run this test file.
+#  python3 -m unittest test_math.py <- I used this command in the terminal to run this test file.
