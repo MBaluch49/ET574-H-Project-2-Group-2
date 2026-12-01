@@ -41,7 +41,8 @@ def custom_factorial(n):
 
 
 '''
-Function name: sqrt
+Khalil Amin
+Function name: sqrt (from given list)
 Purpose: Calculates the square root of a non-negative number.
 Parameters: x - A non-negative integer or float.
 '''
@@ -74,3 +75,43 @@ def sqrt(x):
 
     return approximation
 
+'''
+Khalil Amin
+Function name: compound_interest (Not from approved list)
+Purpose: Calculates the final balance after compound interest.
+Parameters:
+    p - Initial investment amount.
+    r - Annual interest rate as a percentage.
+    t - Number of years.
+    n - Number of times interest compounds per year.
+'''
+
+def compound_interest(p, r, t, n):
+    if not isinstance(p, (int, float)) or isinstance(p, bool):
+        raise TypeError("Initial investment must be a number")
+
+    if not isinstance(r, (int, float)) or isinstance(r, bool):
+        raise TypeError("Interest rate must be a number")
+
+    if not isinstance(t, (int, float)) or isinstance(t, bool):
+        raise TypeError("Time must be a number")
+
+    if not isinstance(n, int) or isinstance(n, bool):
+        raise TypeError("Compounding frequency must be an integer")
+
+    if p < 0 or r < 0 or t < 0:
+        raise ValueError("Values cannot be negative")
+
+    if n <= 0:
+        raise ValueError("Compounding frequency must be greater than zero")
+
+    rate = r / 100
+    base = 1 + rate / n
+    exponent = n * t
+
+    result = 1
+
+    for i in range(int(exponent)):
+        result *= base
+
+    return round(p * result, 2)
