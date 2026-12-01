@@ -38,3 +38,39 @@ def custom_factorial(n):
     for i in range(1, n + 1):
         result *= i
     return result
+
+
+'''
+Function name: sqrt
+Purpose: Calculates the square root of a non-negative number.
+Parameters: x - A non-negative integer or float.
+'''
+
+def sqrt(x):
+    try:
+        if isinstance(x, bool):
+            raise TypeError("Input must be a number")
+
+        x = float(x)
+
+    except (TypeError, ValueError):
+        raise TypeError("sqrt() only accepts numeric values")
+
+    if x < 0:
+        raise ValueError("sqrt() not defined for negative values")
+
+    if x == 0:
+        return 0.0
+
+    approximation = x
+
+    for i in range(100):
+        new_approximation = (approximation + x / approximation) / 2
+
+        if abs(new_approximation - approximation) < 0.000001:
+            return new_approximation
+
+        approximation = new_approximation
+
+    return approximation
+
