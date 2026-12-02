@@ -1,5 +1,5 @@
 import unittest
-from alexpwr import number_power_n
+from math_function import number_power_n
 from math_function import compound_interest
 from math_function import custom_sin, PI
 from math_function import custom_factorial
