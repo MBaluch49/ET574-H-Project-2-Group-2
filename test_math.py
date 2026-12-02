@@ -1,6 +1,8 @@
 import unittest
 from alexpwr import number_power_n
 from math_function import compound_interest
+from math_function import custom_sin, PI
+from math_function import custom_factorial
 
 class TestNumberPowerN(unittest.TestCase):
     def test_positive_exponent(self):
@@ -34,9 +36,6 @@ class TestCompoundInterest(unittest.TestCase):
         with self.assertRaises(ValueError):
             compound_interest(1000, 5, 2, 0)
 #  python3 -m unittest test_math.py -v <- command was used in the terminal to run test
-import unittest
-from math_function import custom_sin, PI
-from math_function import custom_factorial
 
 class sinTesting(unittest.TestCase):
     #----sin----
